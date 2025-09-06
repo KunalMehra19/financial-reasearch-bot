@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+faiss-cpu
+unstructured
+libmagic
+python-magic
+python-dotenv
+tiktoken
+langchain-groq
+langchain-huggingface
+sentence-transformers
